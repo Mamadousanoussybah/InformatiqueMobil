@@ -1,0 +1,54 @@
+<resources>
+    <string name="app_name">Jeux de serpent</string>
+    <string name="left_button_description">left</string>
+    <string name="right_button_description">right</string>
+    <string name="point"> 0 </string>
+    <string name="top_button_description">top</string>
+    <string name="Debut">Demmarer le Jeu</string>
+    <string name="Titre">Jeu du Serpent</string>
+    <string name="pause_button">Pause Button</string>
+    <string name="back_button">retour Button</string>
+    <string name="top_button_desc">Top button</string>
+    <string name="bottom_button_desc">Bouton bas</string>
+    <string name="Email"> Email </string>
+    <string name="nom_d_utilisateur">Nom d\'utilisateur</string>
+    <string name="Connectez_vous">connectez_vous</string>
+    <string name="current_score">Score: 0</string>
+    <string name="view_best_score">Voir le Meilleur Score</string>
+    <string name="back_button_description">Retour au menu</string>
+    <string name="pause_button_description">Pause du jeu</string>
+    <string name="best_score_button">Meilleur Score</string>
+    <string name="register_title">Inscription</string>
+    <string name="email_hint">Adresse mail</string>
+    <string name="password_hint">Mot de passe</string>
+    <string name="already_have_account">Vous avez déjà un compte?</string>
+    <string name="login">Se connecter</string>
+    <string name="back_arrow_description">Retour</string>
+    <string name="logout_button_text">Se déconnecter</string>
+
+    <string name="reprendre_le_jeu">Reprendre le jeu</string>
+    <string name="recommencer_le_jeu">Recommencer le jeu</string>
+    <string name="notice">veillez clicker ici pour jouer</string>
+    <string name="game_over">Game Over</string>
+    <string name="recommence">Recommencer le jeu</string>
+    <string name="score_0">Score: 0</string>
+    <string name="gme_over">Gme Over</string>
+    <string name="pause">Reprendre le jeu</string>
+    <string name="quitter">Quitter</string>
+
+    <string name="btn_easy_text">Facile</string>
+    <string name="btn_medium_text">Moyen</string>
+    <string name="btn_hard_text">Difficile</string>
+    <string name="btn_expert_text">Expert</string>
+    <string name="btn_master_text">Maître</string>
+    <string name="btn_extreme_text">Extrême</string>
+    <string-array name="difficulty_levels">
+        <item>Facile</item>
+        <item>Moyen</item>
+        <item>Difficile</item>
+        <item>Expert</item>
+        <item>Maître</item>
+        <item>Extrême</item>
+    </string-array>
+
+</resources>

@@ -1,0 +1,3 @@
+app_color => #2C7873
+button_color => #F9B34C
+icon_color => #9E9E9E

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:background="@drawable/gameover">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/gme_over"
+        android:fontFamily="sans-serif-medium"
+        android:textSize="45sp"
+        android:padding="10dp"/>
+
+
+    <TextView
+        android:id="@+id/scoreTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/score_0"
+        android:fontFamily="sans-serif-medium"
+        android:textSize="25sp"
+        android:padding="10dp"/>
+
+    <Button
+        android:id="@+id/restartButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/recommence"
+        android:textSize="18sp"
+        android:backgroundTint="@color/Rachid"
+        android:layout_marginTop="20dp"/>
+
+    <Button
+        android:id="@+id/quitButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/quitter"
+        android:textSize="15sp"
+        android:backgroundTint="@color/Rachid"
+        android:layout_marginTop="20dp"/>
+</LinearLayout>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <!-- Zone Retour et Pause (Haut de l'écran) -->
+    <RelativeLayout
+        android:id="@+id/topBar"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_alignParentTop="true"
+        android:background="@color/fond"
+        android:gravity="center_vertical">
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/backBtn"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_alignParentStart="true"
+            android:layout_margin="15dp"
+            android:layout_marginStart="292dp"
+            android:layout_marginEnd="15dp"
+            android:background="@color/white"
+            android:contentDescription="@string/back_button_description"
+            android:padding="10dp"
+            android:src="@drawable/backbtn" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/pauseBtn"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_alignParentEnd="true"
+            android:layout_margin="15dp"
+            android:background="@color/white"
+            android:contentDescription="@string/pause_button_description"
+            android:padding="10dp"
+            android:src="@drawable/pausebtn" />
+
+    </RelativeLayout>
+
+    <!-- Zone de jeu -->
+    <RelativeLayout
+        android:id="@+id/gameArea"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/topBar"
+        android:layout_above="@id/bottomBar"
+        android:background="@color/fond"
+        android:padding="2dp"
+        >
+
+        <SurfaceView
+            android:id="@+id/surfaceView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            />
+
+        <TextView
+            android:id="@+id/scoreTV"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_marginTop="10dp"
+            android:text="@string/point"
+            android:textColor="#FFFFFF"
+            android:textSize="25sp"
+            android:textStyle="bold" />
+    </RelativeLayout>
+
+    <!-- Zone des contrôles -->
+    <LinearLayout
+        android:id="@+id/bottomBar"
+        android:layout_width="match_parent"
+        android:layout_height="223dp"
+        android:layout_alignParentBottom="true"
+        android:background="@drawable/snake"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp">
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/bestScoreBtn"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_gravity="end"
+            android:layout_margin="15dp"
+            android:background="@color/bout"
+            android:contentDescription="@string/best_score_button"
+            android:padding="10dp"
+            android:src="@drawable/backbtn" />
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/topBtn"
+            android:layout_width="80dp"
+            android:layout_height="50dp"
+            android:background="@color/fond"
+            android:contentDescription="@string/top_button_description"
+            android:src="@drawable/top_arrow"
+            android:layout_gravity="center_horizontal"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:orientation="horizontal">
+
+            <androidx.appcompat.widget.AppCompatImageButton
+                android:id="@+id/leftBtn"
+                android:layout_width="80dp"
+                android:layout_height="50dp"
+                android:background="@color/fond"
+                android:contentDescription="@string/left_button_description"
+                android:src="@drawable/left_arrow"/>
+
+            <androidx.appcompat.widget.AppCompatImageButton
+                android:id="@+id/rightBtn"
+                android:layout_width="80dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="80dp"
+                android:background="@color/fond"
+                android:contentDescription="@string/right_button_description"
+                android:src="@drawable/right_arrow"/>
+        </LinearLayout>
+
+        <androidx.appcompat.widget.AppCompatImageButton
+            android:id="@+id/bottomBtn"
+            android:layout_width="80dp"
+            android:layout_height="50dp"
+            android:background="@color/fond"
+            android:contentDescription="@string/bottom_button_desc"
+            android:src="@drawable/bottom_arrow"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="20dp"/>
+    </LinearLayout>
+</RelativeLayout>

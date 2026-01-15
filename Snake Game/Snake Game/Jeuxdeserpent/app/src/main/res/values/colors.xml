@@ -1,0 +1,20 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="fond">#F7490404</color>
+    <color name="bout">#E9062825</color>
+    <color name="tello">#32093A</color>
+    <color name="primaryColor">#6200EE</color>
+    <color name="yellow">#F44336</color>
+    <color name="app_color">#2C7873</color>
+    <color name="buttom_color">#F9B34C</color>
+    <color name="icon_color">#9E9E9E</color>
+    <color name="marron">#8B4513</color>
+    <color name="ocre">#CC7722</color>
+    <color name="text_primary">#000000</color>
+    <color name="button_background">#6200EE</color>
+    <color name="Rachid">#621F39</color>
+</resources>
+
+
+

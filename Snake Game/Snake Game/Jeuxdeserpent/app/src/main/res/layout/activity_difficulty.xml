@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Image en arrière-plan -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop"
+        android:src="@drawable/difficulty"
+        android:contentDescription="@null" />
+
+    <!-- ScrollView pour permettre le défilement -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <!-- Conteneur des boutons -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="20dp">
+
+            <!-- Tous tes boutons -->
+            <Button
+                android:id="@+id/btnEasy"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_easy_text"
+                android:textSize="18sp"
+                android:layout_marginTop="10dp"
+                android:contentDescription="@string/btn_easy_text" />
+
+            <Button
+                android:id="@+id/btnMedium"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_medium_text"
+                android:textSize="18sp"
+                android:layout_marginTop="10dp"
+                android:contentDescription="@string/btn_medium_text" />
+
+            <Button
+                android:id="@+id/btnHard"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_hard_text"
+                android:textSize="18sp"
+                android:layout_marginTop="10dp"
+                android:contentDescription="@string/btn_hard_text" />
+
+            <Button
+                android:id="@+id/btnExpert"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_expert_text"
+                android:textSize="18sp"
+                android:layout_marginTop="10dp"
+                android:contentDescription="@string/btn_expert_text" />
+
+            <Button
+                android:id="@+id/btnMaster"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_master_text"
+                android:textSize="18sp"
+                android:layout_marginTop="10dp"
+                android:contentDescription="@string/btn_master_text" />
+
+            <Button
+                android:id="@+id/btnExtreme"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_extreme_text"
+                android:textSize="18sp"
+                android:layout_marginTop="10dp"
+                android:contentDescription="@string/btn_extreme_text" />
+
+            <Button
+                android:id="@+id/btnLogout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="20dp"
+                android:onClick="logout"
+                android:text="@string/logout_button_text"
+                android:textAllCaps="true"
+                android:textColor="@color/white"
+                android:textSize="18sp"
+                app:cornerRadius="30dp" />
+
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>
